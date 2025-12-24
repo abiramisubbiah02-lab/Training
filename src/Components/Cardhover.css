@@ -1,0 +1,16 @@
+.cards{
+    margin-top: 200px;
+    margin-left: 150px;
+    width:1200px;
+    height:200px;
+    border-color: black;
+    display:grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:20px;
+}
+.butt{
+    width:200px;
+   margin-left: 10px;
+}
+
+ 
