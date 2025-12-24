@@ -56,6 +56,13 @@ const Ecart = () => {
           <p>Price: ${item.price}</p>
         </div>
       ))}
+      {cart.map((item) => (
+        <div key={item.id}>
+          <img src={item.image} width="100" />
+          <h3>{item.title}</h3>
+          <p>Price: ${item.price}</p>
+        </div>
+      ))}
     </div>
   )
 }
